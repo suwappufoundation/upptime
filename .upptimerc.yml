@@ -3,12 +3,14 @@ owner: suwappufoundation
 repo: upptime
 
 sites:
+  # Answers 503 when the API cannot reach its database, so this covers both.
   - name: Suwappu API
     url: https://api.suwappu.bot/health
   - name: Website
     url: https://suwappu.bot
+  # The product repository serves its docs here and treats docs.suwappu.bot as a stale host.
   - name: Docs
-    url: https://docs.suwappu.bot
+    url: https://suwappu.bot/docs
   - name: Terminal
     url: https://terminal.suwappu.bot
 
@@ -23,7 +25,7 @@ status-website:
     - title: Website
       href: https://suwappu.bot
     - title: Docs
-      href: https://docs.suwappu.bot
+      href: https://suwappu.bot/docs
 
 assignees:
   - 0xSoftBoi
