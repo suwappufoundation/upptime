@@ -16,8 +16,8 @@ No checks recorded yet. The first successful Setup CI run fills this table.
 
 ## How it runs
 
-- Endpoints live in [`.upptimerc.yml`](.upptimerc.yml). Changing that file on `master` runs Setup CI, which records a first check, rebuilds this table and publishes the page.
-- The workflows use the built-in `GITHUB_TOKEN` with the permissions each one declares. No personal access token is needed.
+- Endpoints live in [`.upptimerc.yml`](.upptimerc.yml). Changing that file on `master` runs Setup CI, which records a first check, rebuilds this table and pushes the page to the `gh-pages` branch.
+- The workflows use the built-in `GITHUB_TOKEN` with the permissions each one declares, so recording checks should not need a personal access token. Not yet proven: GitHub says that a push made with this token does not start a Pages build, so after a Static Site CI run, check that the live page changed.
 - Uptime CI is scheduled every 5 minutes, but GitHub delays scheduled runs: from July to August 2026 the median gap here was about 50 minutes. Treat this page as a public record, not as paging.
 - An endpoint that goes down opens an issue here, and the issue closes when it recovers.
 - GitHub turns off schedules in a public repository after 60 days without activity. The daily response-time commit prevents that, so if it stops, check the Actions tab.
