@@ -6,7 +6,8 @@
 name: Summary CI
 on:
   schedule:
-    - cron: "0 0 * * *"
+    # Not at 00:00 with Graphs and Uptime: the shared group keeps one waiting run and cancels others.
+    - cron: "22 0 * * *"
   repository_dispatch:
     types: [summary]
   workflow_dispatch:
